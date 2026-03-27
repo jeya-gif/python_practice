@@ -1,0 +1,21 @@
+Product,Region,Units_Sold,Unit_Price
+Laptop,North,nan,950
+Phone,South,300,650
+Tablet,East,180,400
+Monitor,West,90,300
+Keyboard,North,500,80
+Mouse,South,450,40
+Printer,East,70,250
+Camera,West,60,700
+Speaker,North,200,150
+Router,South,160,120
+Smartwatch,East,140,220
+TV,West,55,1200
+Headphones,North,260,180
+Microphone,South,130,210
+Drone,East,40,1500
+Projector,West,35,900
+SSD,North,320,140
+Hard Drive,South,280,110
+Graphics Card,East,50,1300
+Gaming Console,West,75,500

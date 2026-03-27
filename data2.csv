@@ -1,0 +1,27 @@
+Order_ID,Customer_Name,Age,Product,Category,Units_Sold,Unit_Price,Order_Date,Payment_Method,Rating
+1001,John Doe,28,Laptop,Electronics,2,55000,2024-01-15,Credit Card,4
+1002,Jane Smith,thirty,Mobile,Electronics,1,30000,2024/02/20,Debit Card,5
+1003,Rahul Kumar,35,Headphones,Electronics,3,2000,15-03-2024,UPI,4
+1004,Anita Roy,,Tablet,Electronics,2,25000,2024-04-10,Cash,3
+1005,Michael Lee,42,Chair,Furniture,5,4500,2024-05-05,Credit Card,4
+1006,Sara Khan,27,Desk,Furniture,two,7000,2024-06-18,Debit Card,5
+1007,David Miller,31,Monitor,Electronics,1,12000,2024-07-22,UPI,
+1008,Emily Davis,29,Keyboard,Electronics,4,,2024-08-11,Cash,4
+1009,Chris Brown,NaN,Mouse,Electronics,3,800,2024-09-09,Credit Card,5
+1010,John Doe,28,Laptop,Electronics,2,55000,2024-01-15,Credit Card,4
+1011, Priya Sharma ,26,Printer,Electronics,1,15000,2024-10-01,Debit Card,4
+1012,Raj Patel,45,Sofa,Furniture,1,45000,2024-11-12,Cash,5
+1013,Meena Iyer,38,Bed,Furniture,1,65000,2024-12-01,UPI,excellent
+1014,Karan Singh,33,Camera,Electronics,2,abc,2024-12-15,Credit Card,4
+1015,Lisa Wong,30,Smartwatch,Electronics,3,15000,2024-13-01,Debit Card,5
+1016,Tom Hardy,41,Table,Furniture,2,9000,not_available,Cash,3
+1017,Aisha Ali,24,Lamp,Furniture,4,2500,2024-02-30,UPI,4
+1018,Robert King,50,TV,Electronics,1,70000,2024-03-25,Credit Card,5
+1019,Nina Gupta,22,Mobile,Electronics,2,30000,2024-04-18,Debit Card,4
+1020,Arun Das,29,Headphones,Electronics,3,2000,2024-05-20,UPI,4
+1021,John Doe,28,Laptop,Electronics,2,55000,2024-01-15,Credit Card,4
+1022,,34,Refrigerator,Electronics,1,50000,2024-06-30,Cash,5
+1023,Kevin Hart,27,Microwave,Electronics,1,12000,2024-07-15,Debit Card,
+1024,Sophia Loren,abc,AC,Electronics,1,40000,2024-08-20,UPI,4
+1025,Daniel Craig,39,Washing Machine,Electronics,,35000,2024-09-10,Credit Card,5
+1026,Emma Watson,31,Vacuum Cleaner,Electronics,2,15000,2024-10-05,Cash,4

@@ -1,0 +1,36 @@
+import pandas as pd
+
+# 1️⃣ Load the CSV
+df = pd.read_csv("data.csv")
+
+# 2️⃣ Display first 5 rows
+print("First 5 Rows:")
+print(df.head())
+
+# Dataset info
+print("\nDataset Info:")
+print(df.info())
+
+# 3️⃣ Create new column
+df["Total_Sales"] = df["Units_Sold"] * df["Unit_Price"]
+
+print("\nData with Total_Sales:")
+print(df.head())
+
+# 4️⃣ Filter sales where Total_Sales > 100000
+high_sales = df[df["Total_Sales"] > 100000]
+
+print("\nHigh Sales (Total_Sales > 100000):")
+print(high_sales)
+
+# 5️⃣ Group by Product → Total sales
+product_sales = df.groupby("Product")["Total_Sales"].sum()
+
+print("\nTotal Sales by Product:")
+print(product_sales)
+
+# 6️⃣ Group by Region → Total units sold
+region_units = df.groupby("Region")["Units_Sold"].sum()
+
+print("\nTotal Units Sold by Region:")
+print(region_units)
